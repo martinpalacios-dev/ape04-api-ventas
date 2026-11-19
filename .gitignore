@@ -1,0 +1,16 @@
+.venv/
+.env
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.vscode/
+.idea/
+
+### Archivos auxiliares locales (no son parte del proyecto)
+archivos.txt
+separar.py
+requerimientos.txt
